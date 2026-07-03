@@ -1,0 +1,13 @@
+{
+  "buildCommand": "npm install",
+  "outputDirectory": "public",
+  "env": {
+    "ANTHROPIC_MODEL": "claude-sonnet-4-6"
+  },
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "/api/:path*.js"
+    }
+  ]
+}

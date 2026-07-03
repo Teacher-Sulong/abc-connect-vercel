@@ -1,0 +1,16 @@
+{
+  "name": "abc-connect-vercel",
+  "version": "1.0.0",
+  "description": "ABC Connect - 특수교육 대상 학생 행동 중재 및 누적 기록 시스템 (Vercel 배포판)",
+  "type": "module",
+  "engines": {
+    "node": "18.x"
+  },
+  "scripts": {
+    "dev": "node api/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
